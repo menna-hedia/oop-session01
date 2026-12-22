@@ -1,0 +1,15 @@
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\bin\Debug\net10.0\AssignmentOOP1.exe
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\bin\Debug\net10.0\AssignmentOOP1.deps.json
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\bin\Debug\net10.0\AssignmentOOP1.runtimeconfig.json
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\bin\Debug\net10.0\AssignmentOOP1.dll
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\bin\Debug\net10.0\AssignmentOOP1.pdb
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.AssemblyInfo.cs
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.sourcelink.json
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.dll
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\refint\AssignmentOOP1.dll
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.pdb
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\AssignmentOOP1.genruntimeconfig.cache
+C:\Users\DELL\source\repos\AssignmentOOP1\AssignmentOOP1\obj\Debug\net10.0\ref\AssignmentOOP1.dll
